@@ -259,7 +259,7 @@ function render() {
 
   const si=INDS.find(m=>m.key===sel);
   document.getElementById("detTitle").textContent=`${si.icon} ${si.name} \u2014 Historical Greed Score`;
-  detailChart(document.getElement"yId("detChart"),DAILY,sel);
+  detailChart(document.getElementById("detChart"),DAILY,sel);
 }
 
 render();
